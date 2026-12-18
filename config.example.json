@@ -1,0 +1,15 @@
+{
+  "guild_id": "ID_DO_SERVIDOR",
+  "application_id": "ID_DA_APLICACAO",
+  "welcome_role": "Viajante",
+  "moderator_roles": ["Moderador"],
+  "poll_seconds": 5,
+  "links": {
+    "discord": "https://discord.gg/SEU-CONVITE",
+    "twitch": "https://twitch.tv/SEU-CANAL",
+    "youtube": "https://www.youtube.com/@SEU-CANAL",
+    "tiktok": "https://www.tiktok.com/@SEU-CANAL",
+    "instagram": "https://www.instagram.com/SEU-CANAL",
+    "livepix": "https://livepix.gg/SEU-CANAL"
+  }
+}
